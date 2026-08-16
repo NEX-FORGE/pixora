@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+.DS_Store
+npm-debug.log*
+*.log
+cookies.txt
+cookie.txt
+pixora.cookies
+tmpcookies.txt
+.vercel/
+.next/
+coverage/
